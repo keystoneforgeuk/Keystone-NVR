@@ -1,0 +1,48 @@
+name: Something doesn't work
+description: Report a problem with Keystone NVR
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Leave out passwords, camera addresses, support exports and pictures of people.
+  - type: input
+    id: version
+    attributes:
+      label: Keystone version
+      description: Shown on the System page
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the time it happened, and the steps to repeat it if you know them.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Where does Keystone run?
+      placeholder: For example Rocky Linux 10, Docker 29, virtual machine on Hyper-V
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Which device and browser do you use?
+      placeholder: For example iPhone with Safari. Leave empty if it doesn't matter
+  - type: input
+    id: camera
+    attributes:
+      label: Camera make and model
+      placeholder: Only if the problem is with one camera
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send this
+      options:
+        - label: I have removed passwords, addresses and private pictures
+          required: true
+        - label: I use the latest version, or can't update because of this problem
+          required: true

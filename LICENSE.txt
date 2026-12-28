@@ -1,0 +1,129 @@
+KEYSTONE NVR LICENCE
+Draft 1, 28 December 2026. NOT IN FORCE until published with a release.
+
+Copyright (c) 2026 Chris Smith, trading as Keystone Forge ("we", "us").
+Contact: contact@keystoneforge.uk
+
+In short (this summary is not part of the licence):
+- Free to use at home.
+- Business use needs a paid licence. Ask us.
+- You may not sell it, pass on changed copies or present it as your own.
+- It is not a guaranteed security system. Keep that in mind.
+
+
+1. WHAT THIS COVERS
+
+"Keystone" means the Keystone NVR software, its installer and its
+documentation, in the version this licence came with. Keystone is licensed
+to you, not sold. By installing or using it you accept this licence.
+
+
+2. HOME USE IS FREE
+
+You may install and use Keystone free of charge, on as many of your own
+systems and with as many cameras as you like, to look after a home that you
+or your family live in or use privately. This includes:
+ a) the garden, garage, drive and outbuildings of that home;
+ b) a second home or holiday home that is not rented out;
+ c) a home where you also work, as long as the cameras are there mainly to
+    look after the home;
+ d) helping family or friends to use it in their own homes.
+
+You may pay someone to install Keystone in your home. They may charge for
+their time and equipment, but not for Keystone itself.
+
+
+3. BUSINESS USE NEEDS A PAID LICENCE
+
+Any use that is not home use under section 2 needs a separate written
+licence from us. This includes:
+ a) shops, offices, workshops, farms, warehouses and other workplaces;
+ b) property that is rented out, holiday lets, and shared areas of
+    buildings looked after by a landlord or managing agent;
+ c) public bodies and schools;
+ d) offering Keystone to others as a service, or including it in a product
+    or system that you sell.
+
+Charities, clubs and community groups: please ask. We may allow this free
+of charge.
+
+A business may try Keystone free of charge for 30 days, to decide whether
+to buy a licence.
+
+
+4. WHAT YOU MAY NOT DO
+
+Unless we agree in writing, you may not:
+ a) sell, rent or lend Keystone, or charge for access to it;
+ b) publish or pass on Keystone, or changed versions of it. You are welcome
+    to share the link to our official download;
+ c) remove or change copyright notices, or present Keystone as your own;
+ d) copy its code into other software;
+ e) decompile or reverse engineer it.
+
+These limits do not apply where the law gives you a right that a licence
+cannot take away.
+
+You may make backup copies, and look at Keystone to check its security. If
+you find a problem, please follow SECURITY.md.
+
+
+5. SOFTWARE BY OTHERS
+
+Keystone is delivered with software made by others, including FFmpeg, x264
+and Alpine Linux packages. Each has its own licence, listed in
+THIRD-PARTY-NOTICES. Those licences apply to that software. Nothing in this
+licence limits the rights they give you, including the right to its source
+code, to change it and to pass it on.
+
+
+6. YOUR RECORDINGS AND THE LAW
+
+Your recordings and settings are yours. You are responsible for using
+cameras lawfully. That includes privacy and data protection rules, for
+example when a camera also sees a neighbour's property or a public place.
+
+
+7. UPDATES, SUPPORT AND LATER VERSIONS
+
+We may offer updates and help, but do not promise either under this free
+licence. Later versions may come with different terms. That does not change
+the terms of a version you already have.
+
+
+8. NO GUARANTEE
+
+Keystone is a recording tool, not a guaranteed security or alarm system.
+Recordings can be missed or lost, for example through a power cut, a full
+or faulty disk, a network fault or an error in the software. Beta versions
+are test versions, and more likely to contain errors. Do not rely on
+Keystone alone where a missed recording could cause injury or serious loss.
+
+As far as the law allows, Keystone is provided "as is", without any
+warranty.
+
+
+9. OUR LIABILITY
+
+Nothing in this licence limits liability that cannot be limited by law, such
+as liability for death or personal injury caused by negligence, or for
+fraud. If you are a consumer, your legal rights are not affected.
+
+Apart from that, and as far as the law allows, we are not liable for loss or
+damage that results from using Keystone or being unable to use it, including
+missing recordings, theft, damage to property, lost data and lost profit.
+
+
+10. ENDING THIS LICENCE
+
+This licence ends if you break its terms and do not put that right within
+30 days after we ask you to. You must then stop using Keystone. Your
+recordings remain yours.
+
+
+11. LAW
+
+The law of England and Wales applies. If you are a consumer living
+elsewhere, you keep the protection of the law where you live, and may bring
+a claim there. If part of this licence turns out to be invalid, the rest
+still applies.

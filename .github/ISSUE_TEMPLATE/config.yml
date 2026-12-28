@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/keystoneforgeuk/keystone-nvr/security/policy
+    about: Please don't report security problems in public. Read this first.
+  - name: Business licence
+    url: https://github.com/keystoneforgeuk/keystone-nvr#licence-and-price
+    about: Home use is free. Questions about business use go to contact@keystoneforge.uk.
