@@ -1,12 +1,12 @@
-# Keystone NVR from GitHub, with updates by itself every night (docs/INSTALL-GITHUB.md). Settings are in .env.
+# Keystone NVR from GitHub (docs/INSTALL-GITHUB.md). Settings are in .env. Only Keystone itself: updates at night are a separate choice, see the guide.
 name: keystone-nvr
 
 services:
   nvr:
-    # latest, not a digest: the nightly update below looks for a newer one.
+    # latest, not a digest: "docker compose pull", or an updater of your own, finds the newer one.
     image: "${KEYSTONE_IMAGE:-ghcr.io/keystoneforgeuk/keystone-nvr:latest}"
     restart: unless-stopped
-    labels:
+    labels:   # for an updater that only touches containers with this label (the guide, "Updates at night")
       com.centurylinklabs.watchtower.enable: "true"
     read_only: true
     security_opt: ["no-new-privileges:true"]
@@ -38,24 +38,3 @@ services:
     healthcheck: {test: [CMD, python3, -m, keystone_nvr.healthcheck], interval: 15s, timeout: 5s, retries: 3, start_period: 30s}
     stop_grace_period: 60s
     logging: {driver: json-file, options: {max-size: 10m, max-file: "3"}}
-
-  # Looks once a night for a newer image and replaces only containers with the label "enable" above.
-  watchtower:
-    image: nickfedor/watchtower:1.26.0@sha256:d73802645e00afd97d38318b2405879a1f6b44824f415bc72ffa03c06c8b1d05
-    restart: unless-stopped
-    environment:
-      TZ: "${TZ:-Etc/UTC}"
-      DOCKER_CONFIG: /login
-      WATCHTOWER_LABEL_ENABLE: "true"
-      WATCHTOWER_SCHEDULE: "${WATCHTOWER_SCHEDULE:-0 0 4 * * *}"   # second minute hour: 04:00 in the zone TZ
-      WATCHTOWER_TIMEOUT: 60s            # Keystone closes its recordings first
-      WATCHTOWER_INCLUDE_RESTARTING: "true"   # so that a corrected version also reaches a Keystone that does not start
-      WATCHTOWER_DISK_SPACE_MAX: "${WATCHTOWER_DISK_SPACE_MAX:-3GB}"   # no update when all images together take this much; old ones stay for going back
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-      - /root/.docker:/login:ro          # what "sudo docker login" wrote; the folder, so that a new token counts at once
-    # SELinux keeps containers away from the Docker socket; only this one is let through.
-    security_opt: ["label:disable", "no-new-privileges:true"]
-    cap_drop: [ALL]
-    read_only: true
-    logging: {driver: json-file, options: {max-size: 5m, max-file: "2"}}
