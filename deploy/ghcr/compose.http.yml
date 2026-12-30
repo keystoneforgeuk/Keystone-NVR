@@ -1,0 +1,7 @@
+# Without HTTPS, because you chose it: one port, no certificate. Used by COMPOSE_FILE in .env. Needs Docker Compose 2.24 or later.
+services:
+  nvr:
+    environment:
+      KEYSTONE_WEB_MODE: http
+    ports: !override
+      - "0.0.0.0:${KEYSTONE_HTTP_PORT:-80}:8080"
