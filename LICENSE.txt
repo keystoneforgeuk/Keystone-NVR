@@ -1,5 +1,5 @@
 KEYSTONE NVR LICENCE
-Draft 1, 28 December 2026. NOT IN FORCE until published with a release.
+Version 1, 31 December 2026.
 
 Copyright (c) 2026 Chris Smith, trading as Keystone Forge ("we", "us").
 Contact: contact@keystoneforge.uk

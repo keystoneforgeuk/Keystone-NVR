@@ -1,13 +1,12 @@
-<!-- DRAFT 1, 28 Dec 2026. Fill in everything in [BRACKETS] before publishing. -->
-
 # Security
 
 ## Report a problem
 
 Please **don't open a public issue** for a security problem. Use one of these instead:
 
-- **Report a vulnerability** on this repository's Security tab [TURN ON: private vulnerability reporting]
-- Email contact@keystoneforge.uk with "Security" in the subject
+- **Report a vulnerability** on this repository's [Security tab](https://github.com/keystoneforgeuk/Keystone-NVR/security/advisories/new). Only you and we can read it.
+- The [contact form](https://keystoneforge.uk/contact) of Keystone Forge. Start your message with "Security".
+- Email contact@keystoneforge.uk with "Security" in the subject.
 
 Tell us:
 
@@ -32,8 +31,8 @@ Only the latest version gets security fixes. Please update before you report.
 
 ## Using Keystone safely
 
-- Don't open Keystone's port on your router. Use a VPN to watch from outside.
-- Use HTTPS if other people share your network. Without it, passwords and sign-in cookies can be read on that network.
+- Don't open Keystone's ports on your router. Use a VPN to watch from outside.
+- Keep HTTPS on, as it is in a new installation. Without it, passwords and sign-in cookies can be read on that network.
 - Give each person their own user, and only the cameras they need.
 - Give Keystone its own view-only user on each camera.
 - Keep cameras on a separate network if you can.
