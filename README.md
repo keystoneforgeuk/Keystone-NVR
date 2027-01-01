@@ -49,7 +49,6 @@ Keep Keystone on your home network. **Don't open its ports on your router.** To 
 - **Safari plays recordings only after the device trusts Keystone's certificate.** Live works without that.
 - **A configuration backup can be restored into the same version or a later one, not into an older one.** Going back to an earlier version of Keystone isn't supported.
 - We have tested with eight cameras at most.
-- **The installation guide wasn't tested on an empty Rocky Linux machine with SELinux enforcing.**
 
 ## Privacy
 
